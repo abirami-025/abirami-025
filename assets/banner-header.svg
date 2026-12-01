@@ -1,0 +1,103 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06040d"/>
+      <stop offset="50%" stop-color="#110924"/>
+      <stop offset="100%" stop-color="#06040d"/>
+    </linearGradient>
+    <linearGradient id="neonWave" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff2a8d"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="250" y1="50" x2="650" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#ff8ac6"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+    <linearGradient id="wingGradL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff2a8d"/>
+      <stop offset="60%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+    <radialGradient id="glowPink" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff2a8d" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ff2a8d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Midnight Void Background -->
+  <rect width="900" height="220" rx="18" fill="url(#bgGrad)"/>
+
+  <!-- Ambient Neon Orbs -->
+  <circle cx="170" cy="100" r="140" fill="url(#glowPink)"/>
+  <circle cx="730" cy="110" r="150" fill="url(#glowCyan)"/>
+
+  <!-- Top & Bottom Neon Waves -->
+  <path d="M0 185 Q 225 148 450 182 T 900 172 L 900 220 L 0 220 Z" fill="url(#neonWave)" fill-opacity="0.22"/>
+  <path d="M0 198 Q 250 165 500 195 T 900 188 L 900 220 L 0 220 Z" fill="url(#neonWave)" fill-opacity="0.35"/>
+  <path d="M0 185 Q 225 148 450 182 T 900 172" stroke="url(#neonWave)" stroke-width="2" fill="none" opacity="0.8"/>
+
+  <!-- Stardust Sparkles -->
+  <circle cx="80" cy="44" r="2" fill="#ffeaa7" opacity="0.9">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="190" cy="155" r="1.8" fill="#00f0ff" opacity="0.8">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="280" cy="36" r="1.5" fill="#ff2a8d" opacity="0.85">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="1.9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="620" cy="40" r="2" fill="#00f0ff" opacity="0.9">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="715" cy="148" r="2.2" fill="#ffeaa7" opacity="0.9">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.1s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="835" cy="54" r="1.7" fill="#ff2a8d" opacity="0.85">
+    <animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.0s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- 4-Point Fairy Stars -->
+  <path d="M135 55 L138 63 L146 66 L138 69 L135 77 L132 69 L124 66 L132 63 Z" fill="#ffeaa7" opacity="0.9"/>
+  <path d="M770 46 L773 54 L781 57 L773 60 L770 68 L767 60 L759 57 L767 54 Z" fill="#00f0ff" opacity="0.9"/>
+  <path d="M235 130 L237 136 L243 138 L237 140 L235 146 L233 140 L227 138 L233 136 Z" fill="#ff2a8d" opacity="0.85"/>
+  <path d="M675 125 L677 130 L682 132 L677 134 L675 139 L673 134 L668 132 L673 130 Z" fill="#ffeaa7" opacity="0.85"/>
+
+  <!-- Left Glowing Butterfly -->
+  <g transform="translate(88, 72) scale(0.55) rotate(-14)">
+    <path d="M48 45 C36 14, 4 14, 10 44 C14 58, 35 56, 48 50 Z" fill="url(#wingGradL)" opacity="0.95"/>
+    <path d="M48 50 C32 58, 14 66, 22 80 C32 88, 44 70, 49 54 Z" fill="url(#wingGradL)" opacity="0.9"/>
+    <path d="M52 45 C64 14, 96 14, 90 44 C86 58, 65 56, 52 50 Z" fill="url(#wingGradL)" opacity="0.95"/>
+    <path d="M52 50 C68 58, 86 66, 78 80 C68 88, 56 70, 51 54 Z" fill="url(#wingGradL)" opacity="0.9"/>
+    <ellipse cx="50" cy="50" rx="3" ry="13" fill="#ffffff"/>
+    <path d="M48 34 Q40 22 34 24" stroke="#00f0ff" stroke-width="2" stroke-linecap="round"/>
+    <path d="M52 34 Q60 22 66 24" stroke="#ff2a8d" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right Glowing Butterfly -->
+  <g transform="translate(755, 68) scale(0.62) rotate(12)">
+    <path d="M48 45 C36 14, 4 14, 10 44 C14 58, 35 56, 48 50 Z" fill="url(#wingGradL)" opacity="0.95"/>
+    <path d="M48 50 C32 58, 14 66, 22 80 C32 88, 44 70, 49 54 Z" fill="url(#wingGradL)" opacity="0.9"/>
+    <path d="M52 45 C64 14, 96 14, 90 44 C86 58, 65 56, 52 50 Z" fill="url(#wingGradL)" opacity="0.95"/>
+    <path d="M52 50 C68 58, 86 66, 78 80 C68 88, 56 70, 51 54 Z" fill="url(#wingGradL)" opacity="0.9"/>
+    <ellipse cx="50" cy="50" rx="3" ry="13" fill="#ffffff"/>
+    <path d="M48 34 Q40 22 34 24" stroke="#00f0ff" stroke-width="2" stroke-linecap="round"/>
+    <path d="M52 34 Q60 22 66 24" stroke="#ff2a8d" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Main Heading & Tagline -->
+  <text x="450" y="96" text-anchor="middle" font-family="'Segoe UI', 'Outfit', 'Inter', Arial, sans-serif" font-size="54" font-weight="800" fill="url(#nameGrad)" letter-spacing="-0.5">
+    Abirami M
+  </text>
+  <text x="450" y="132" text-anchor="middle" font-family="'Consolas', 'JetBrains Mono', monospace" font-size="16" font-weight="600" fill="#d8cce8" letter-spacing="1.2">
+    ✦ Cybersecurity Analyst · SOC &amp; SIEM · Security Defense Builder ✦
+  </text>
+
+  <!-- Border Frame -->
+  <rect x="1" y="1" width="898" height="218" rx="17" stroke="url(#neonWave)" stroke-opacity="0.35" stroke-width="1.5" fill="none"/>
+</svg>
