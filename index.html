@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Abirami M — Cybersecurity Portfolio 🦋</title>
+  <meta name="description" content="Abirami M — M.Sc. Cybersecurity | SOC Analyst | Threat Detection | SIEM"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=2.1"/>
+</head>
+<body>
+
+<!-- ══════════════ MAGICAL PARTICLE CANVAS ══════════════ -->
+<canvas id="particles"></canvas>
+
+<!-- ══════════════ FAIRY / BUTTERFLY SCROLL GUIDE ══════════════ -->
+<div id="fairy-guide" class="fairy-guide" aria-hidden="true">
+  <div class="fairy-wings-wrapper">
+    <svg class="fairy-butterfly" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="fairyWingLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#ff2a8d" stop-opacity="0.95" />
+          <stop offset="55%" stop-color="#a855f7" stop-opacity="0.85" />
+          <stop offset="100%" stop-color="#00f0ff" stop-opacity="0.95" />
+        </linearGradient>
+        <linearGradient id="fairyWingRight" x1="100%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#ff2a8d" stop-opacity="0.95" />
+          <stop offset="55%" stop-color="#a855f7" stop-opacity="0.85" />
+          <stop offset="100%" stop-color="#00f0ff" stop-opacity="0.95" />
+        </linearGradient>
+        <filter id="fairyGlowEffect" x="-40%" y="-40%" width="180%" height="180%">
+          <feGaussianBlur stdDeviation="4" result="blur" />
+          <feComposite in="SourceGraphic" in2="blur" operator="over" />
+        </filter>
+      </defs>
+      <!-- Left Wing Group -->
+      <g class="wing wing-left">
+        <path d="M 48 45 C 38 16, 6 15, 10 44 C 14 58, 35 56, 48 50 Z" fill="url(#fairyWingLeft)" filter="url(#fairyGlowEffect)" />
+        <path d="M 46 44 C 36 24, 16 23, 20 42 C 23 51, 38 49, 46 47 Z" fill="#ffeaa7" opacity="0.45" />
+        <path d="M 48 50 C 32 58, 14 66, 22 80 C 32 88, 44 70, 49 54 Z" fill="url(#fairyWingLeft)" filter="url(#fairyGlowEffect)" />
+      </g>
+      <!-- Right Wing Group -->
+      <g class="wing wing-right">
+        <path d="M 52 45 C 62 16, 94 15, 90 44 C 86 58, 65 56, 52 50 Z" fill="url(#fairyWingRight)" filter="url(#fairyGlowEffect)" />
+        <path d="M 54 44 C 64 24, 84 23, 80 42 C 77 51, 62 49, 54 47 Z" fill="#ffeaa7" opacity="0.45" />
+        <path d="M 52 50 C 68 58, 86 66, 78 80 C 68 88, 56 70, 51 54 Z" fill="url(#fairyWingRight)" filter="url(#fairyGlowEffect)" />
+      </g>
+      <!-- Butterfly Body -->
+      <g class="fairy-body">
+        <ellipse cx="50" cy="50" rx="3.5" ry="14" fill="#ffffff" />
+        <circle cx="50" cy="34" r="3.5" fill="#ffeaa7" />
+        <path d="M 48 32 Q 40 20 34 22" stroke="#00f0ff" stroke-width="1.8" stroke-linecap="round" fill="none" />
+        <path d="M 52 32 Q 60 20 66 22" stroke="#ff2a8d" stroke-width="1.8" stroke-linecap="round" fill="none" />
+        <circle cx="34" cy="22" r="1.6" fill="#00f0ff" />
+        <circle cx="66" cy="22" r="1.6" fill="#ff2a8d" />
+      </g>
+    </svg>
+    <div class="fairy-aura"></div>
+  </div>
+</div>
+
+<!-- ══════════════ NAVBAR ══════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-sparkle">✦</span>
+      <span class="logo-bracket">&lt;</span>Abi<span class="logo-slash">/</span><span class="logo-bracket">&gt;</span>
+      <span class="logo-butterfly">🦋</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="assets/Abirami_M_Resume.pdf" target="_blank" class="nav-resume-btn"><i class="bi bi-file-earmark-arrow-down"></i> Resume</a></li>
+      <li><a href="#contact" class="nav-cta"><span class="btn-sparkle">✦</span> Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ══════════════ HERO ══════════════ -->
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <div class="hero-text">
+      <div class="hero-greeting">
+        <span class="fairy-sparkle-icon">✦</span>
+        <span class="terminal-prompt">$</span>
+        <span>Hello, I'm</span>
+      </div>
+      <h1 class="hero-name">
+        <span class="name-glow">Abirami M</span>
+      </h1>
+      <div class="hero-typing">
+        <span class="typing-prefix">✧ </span>
+        <span class="typed-text" id="typed-text"></span>
+        <span class="cursor">|</span>
+      </div>
+      <p class="hero-desc">
+        M.Sc. Cybersecurity graduate passionate about threat detection,
+        SIEM analysis, and building intelligent security tools that protect our digital realm.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-primary-glow">
+          <span class="btn-icon">🦋</span> View My Work
+        </a>
+        <a href="assets/Abirami_M_Resume.pdf" target="_blank" class="btn-outline-glow">
+          <i class="bi bi-file-earmark-pdf me-2"></i> View Resume
+        </a>
+        <a href="#contact" class="btn-ghost-glow">
+          <i class="bi bi-stars me-2"></i> Get in Touch
+        </a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="image-ring"></div>
+      <div class="image-ring ring-2"></div>
+      <div class="image-ring ring-3"></div>
+      <img src="assets/profile.jpg" alt="Abirami M" class="profile-photo"/>
+      <div class="image-badge">
+        <span class="badge-sparkle">✦</span> 🦋 Security Analyst
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ ABOUT ══════════════ -->
+<section class="section" id="about">
+  <div class="container">
+    <h2 class="section-title" data-aos>
+      <span class="title-sparkle">✦</span>
+      <span class="title-num">01.</span> About Me
+    </h2>
+    <div class="about-grid">
+      <div class="about-text" data-aos>
+        <p>
+          I'm a <span class="highlight">Cybersecurity M.Sc. graduate</span> from Bharathiar University
+          with a strong passion for safeguarding digital ecosystems. My key focus areas include
+          <span class="highlight">threat detection</span>, <span class="highlight">SIEM log analysis</span>,
+          and <span class="highlight">incident response</span>.
+        </p>
+        <p>
+          I build real-world security defenses — from an Android threat detection suite
+          catching smishing and vishing in real-time, to a plug-and-play web SIEM
+          protecting small business applications with MITRE ATT&CK integration.
+        </p>
+        <p>
+          I believe in mastering security from the ground up — not just running tools,
+          but engineering the detection logic under the hood.
+        </p>
+        <div class="about-info">
+          <div class="info-item">
+            <i class="bi bi-geo-alt"></i>
+            <span>Pondicherry, India</span>
+          </div>
+          <div class="info-item">
+            <i class="bi bi-mortarboard"></i>
+            <span>M.Sc. Cybersecurity · CGPA 8.1</span>
+          </div>
+          <div class="info-item">
+            <i class="bi bi-patch-check"></i>
+            <span>SC-200 Certified · CBTP with Merit</span>
+          </div>
+          <div class="info-item">
+            <i class="bi bi-shield-check" style="color: var(--neon-pink);"></i>
+            <span>TryHackMe: Top 0.3% · SOC Level-Up</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-terminal" data-aos>
+        <div class="terminal-window">
+          <div class="terminal-header">
+            <span class="dot pink"></span>
+            <span class="dot purple"></span>
+            <span class="dot cyan"></span>
+            <span class="terminal-title">✦ abirami@kali:~ (fairy-core)</span>
+          </div>
+          <div class="terminal-body">
+            <div class="term-line"><span class="prompt">✦ $</span> cat about.txt</div>
+            <div class="term-line output">Name: Abirami M</div>
+            <div class="term-line output">Role: Cybersecurity Analyst</div>
+            <div class="term-line output">Education: M.Sc. Cyber Security</div>
+            <div class="term-line output">Focus: SOC · SIEM · Threat Detection</div>
+            <div class="term-line"><span class="prompt">✦ $</span> cat interests.txt</div>
+            <div class="term-line output">› Threat Hunting & Log Analysis</div>
+            <div class="term-line output">› SIEM Pipeline Engineering</div>
+            <div class="term-line output">› Building Security Tools & SIEM Dashboards</div>
+            <div class="term-line output">› MITRE ATT&CK Framework Mapping</div>
+            <div class="term-line"><span class="prompt">✦ $</span> <span class="cursor-blink">_</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ SKILLS ══════════════ -->
+<section class="section section-alt" id="skills">
+  <div class="container">
+    <h2 class="section-title" data-aos>
+      <span class="title-sparkle">✦</span>
+      <span class="title-num">02.</span> Skills & Tools
+    </h2>
+    <div class="skills-grid" data-aos>
+      <!-- Security -->
+      <div class="skill-card">
+        <div class="skill-icon"><i class="bi bi-shield-lock"></i></div>
+        <h3>Security</h3>
+        <div class="skill-tags">
+          <span class="tag">SIEM</span><span class="tag">Splunk</span>
+          <span class="tag">Log Analysis</span><span class="tag">Threat Detection</span>
+          <span class="tag">Incident Response</span><span class="tag">MITRE ATT&CK</span>
+          <span class="tag">Vulnerability Assessment</span>
+        </div>
+      </div>
+      <!-- Tools -->
+      <div class="skill-card">
+        <div class="skill-icon"><i class="bi bi-tools"></i></div>
+        <h3>Tools</h3>
+        <div class="skill-tags">
+          <span class="tag">Wireshark</span><span class="tag">Nmap</span>
+          <span class="tag">Burp Suite</span><span class="tag">Metasploit</span>
+          <span class="tag">Snort</span><span class="tag">Zeek</span>
+          <span class="tag">Wazuh</span><span class="tag">Autopsy</span>
+          <span class="tag">Shodan</span><span class="tag">VirusTotal</span>
+        </div>
+      </div>
+      <!-- Networking -->
+      <div class="skill-card">
+        <div class="skill-icon"><i class="bi bi-hdd-network"></i></div>
+        <h3>Networking</h3>
+        <div class="skill-tags">
+          <span class="tag">TCP/IP</span><span class="tag">DNS</span>
+          <span class="tag">HTTP/S</span><span class="tag">Firewalls</span>
+          <span class="tag">VPNs</span><span class="tag">IDS/IPS</span>
+        </div>
+      </div>
+      <!-- Scripting -->
+      <div class="skill-card">
+        <div class="skill-icon"><i class="bi bi-terminal"></i></div>
+        <h3>Systems & Scripting</h3>
+        <div class="skill-tags">
+          <span class="tag">Python</span><span class="tag">Bash</span>
+          <span class="tag">Linux CLI</span><span class="tag">Windows Admin</span>
+          <span class="tag">Flask</span><span class="tag">Kotlin</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ PROJECTS ══════════════ -->
+<section class="section" id="projects">
+  <div class="container">
+    <h2 class="section-title" data-aos>
+      <span class="title-sparkle">✦</span>
+      <span class="title-num">03.</span> Projects
+    </h2>
+    <div class="projects-grid" data-aos>
+
+      <!-- Project 1: CyberGuardian -->
+      <div class="project-card featured">
+        <div class="project-top">
+          <div class="project-label">Major Project</div>
+          <div class="project-links">
+            <a href="https://github.com/abirami-025" target="_blank" title="GitHub Source">
+              <i class="bi bi-github"></i>
+            </a>
+          </div>
+        </div>
+        <h3 class="project-title">CyberGuardian Security Suite</h3>
+        <div class="project-tagline">Android Threat Engine & Permission Auditor</div>
+        <p class="project-desc">
+          An on-device Android security suite intercepting SMS smishing and vishing calls in under 500ms, auditing dangerous permission combinations, and detecting covert hardware surveillance.
+        </p>
+        <div class="project-tech">
+          <span>Kotlin</span><span>Android SDK</span><span>Jetpack Compose</span>
+          <span>Room DB</span><span>PostgreSQL</span>
+        </div>
+        <div class="project-actions">
+          <button class="btn-project-details" data-project="cyberguardian">
+            <span class="btn-butterfly">🦋</span> View Architecture & Features
+          </button>
+          <a href="https://github.com/abirami-025" target="_blank" class="btn-project-code">
+            <i class="bi bi-code-slash"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 2: SentinelWatch -->
+      <div class="project-card featured">
+        <div class="project-top">
+          <div class="project-label">Web Security Platform</div>
+          <div class="project-links">
+            <a href="https://github.com/abirami-025/SentinelWatch" target="_blank" title="GitHub Repository">
+              <i class="bi bi-github"></i>
+            </a>
+          </div>
+        </div>
+        <h3 class="project-title">SentinelWatch</h3>
+        <div class="project-tagline">Web Security Platform & AI-Driven Mini-SIEM</div>
+        <p class="project-desc">
+          A plug-and-play web defense platform for small businesses with real-time detection (SQLi, XSS, Brute Force, Honeypots), auto IP blocking, MITRE ATT&CK mapping, and Gemini AI briefings.
+        </p>
+        <div class="project-tech">
+          <span>Python</span><span>Flask</span><span>Gemini AI</span>
+          <span>WebSocket</span><span>Leaflet.js</span><span>AbuseIPDB</span>
+        </div>
+        <div class="project-actions">
+          <button class="btn-project-details" data-project="sentinelwatch">
+            <span class="btn-butterfly">🦋</span> View Architecture & Features
+          </button>
+          <a href="https://github.com/abirami-025/SentinelWatch" target="_blank" class="btn-project-code">
+            <i class="bi bi-code-slash"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 3: ImCrypt -->
+      <div class="project-card">
+        <div class="project-top">
+          <div class="project-label">Minor Project</div>
+          <div class="project-links">
+            <a href="https://github.com/abirami-025" target="_blank" title="GitHub Source">
+              <i class="bi bi-github"></i>
+            </a>
+          </div>
+        </div>
+        <h3 class="project-title">ImCrypt GUI</h3>
+        <div class="project-tagline">Forensic-Grade Cryptographic Desktop Utility</div>
+        <p class="project-desc">
+          Cross-platform desktop application enforcing AES-256-GCM authenticated encryption with PBKDF2 key derivation, zero-key RAM persistence, and tamper-evident forensic audit logging.
+        </p>
+        <div class="project-tech">
+          <span>Node.js</span><span>Electron</span><span>AES-256-GCM</span>
+          <span>PBKDF2</span><span>SHA-256</span>
+        </div>
+        <div class="project-actions">
+          <button class="btn-project-details" data-project="imcrypt">
+            <span class="btn-butterfly">🦋</span> View Architecture & Features
+          </button>
+          <a href="https://github.com/abirami-025" target="_blank" class="btn-project-code">
+            <i class="bi bi-code-slash"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ CERTIFICATIONS ══════════════ -->
+<section class="section section-alt" id="certifications">
+  <div class="container">
+    <h2 class="section-title" data-aos>
+      <span class="title-sparkle">✦</span>
+      <span class="title-num">04.</span> Certifications
+    </h2>
+    <div class="certs-grid" data-aos>
+      <div class="cert-card">
+        <i class="bi bi-patch-check-fill"></i>
+        <h4>Microsoft SC-200</h4>
+        <p>Security Operations Analyst Associate</p>
+      </div>
+      <div class="cert-card">
+        <i class="bi bi-patch-check-fill"></i>
+        <h4>CBTP with Merit</h4>
+        <p>Certified Blue Team Practitioner — The SecOps Group</p>
+      </div>
+      <div class="cert-card">
+        <i class="bi bi-patch-check-fill"></i>
+        <h4>NASSCOM Gold</h4>
+        <p>Certificate in Cyber Security</p>
+      </div>
+      <div class="cert-card">
+        <i class="bi bi-patch-check-fill"></i>
+        <h4>CoFPS</h4>
+        <p>Online Fraud Prevention Specialist</p>
+      </div>
+      <div class="cert-card">
+        <i class="bi bi-patch-check-fill"></i>
+        <h4>Splunk</h4>
+        <p>Intro to Splunk</p>
+      </div>
+      <div class="cert-card">
+        <i class="bi bi-patch-check-fill"></i>
+        <h4>Google / Coursera</h4>
+        <p>Foundations of Cybersecurity</p>
+      </div>
+      <div class="cert-card">
+        <i class="bi bi-patch-check-fill"></i>
+        <h4>Cisco</h4>
+        <p>Introduction to Cybersecurity</p>
+      </div>
+      <div class="cert-card">
+        <i class="bi bi-patch-check-fill"></i>
+        <h4>NPTEL</h4>
+        <p>Cyber Security & Privacy</p>
+      </div>
+      <div class="cert-card">
+        <i class="bi bi-patch-check-fill"></i>
+        <h4>Google Cloud</h4>
+        <p>Gen AI Academy — APAC 2026</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ CONTACT ══════════════ -->
+<section class="section" id="contact">
+  <div class="container">
+    <h2 class="section-title" data-aos>
+      <span class="title-sparkle">✦</span>
+      <span class="title-num">05.</span> Get in Touch
+    </h2>
+    <div class="contact-content" data-aos>
+      <p class="contact-desc">
+        I'm actively looking for <span class="highlight">SOC Analyst</span> and
+        <span class="highlight">Cybersecurity Analyst</span> roles.
+        If you think I'd be a great match for your team or would like to connect — my inbox is always open!
+      </p>
+      <div class="contact-links">
+        <a href="mailto:abiramim04@gmail.com" class="contact-card">
+          <i class="bi bi-envelope-heart"></i>
+          <span>abiramim04@gmail.com</span>
+        </a>
+        <a href="https://www.linkedin.com/in/abirami-m-497014413" target="_blank" class="contact-card">
+          <i class="bi bi-linkedin"></i>
+          <span>LinkedIn</span>
+        </a>
+        <a href="https://github.com/abirami-025" target="_blank" class="contact-card">
+          <i class="bi bi-github"></i>
+          <span>GitHub</span>
+        </a>
+      </div>
+      <a href="mailto:abiramim04@gmail.com" class="btn-primary-glow mt-lg">
+        <span class="btn-icon">🦋</span> Say Hello
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer class="footer">
+  <div class="container">
+    <p>Designed with fairy stardust & code by <span class="highlight">Abirami M</span> 🦋</p>
+    <p class="footer-sub">© 2026 · Cybersecurity Portfolio · All Rights Reserved</p>
+  </div>
+</footer>
+
+<!-- ══════════════ PROJECT ARCHITECTURE MODAL ══════════════ -->
+<div id="project-modal" class="project-modal" aria-hidden="true">
+  <div class="project-modal-backdrop" id="modal-backdrop"></div>
+  <div class="project-modal-dialog">
+    <div class="modal-header">
+      <div class="modal-title-group">
+        <span class="modal-badge" id="modal-badge">Project Dossier</span>
+        <h3 class="modal-title" id="modal-title">Project Title</h3>
+        <p class="modal-tagline" id="modal-tagline">Tagline</p>
+      </div>
+      <button class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+    </div>
+    <div class="modal-body" id="modal-body">
+      <!-- Detailed content injected by JS -->
+    </div>
+    <div class="modal-footer">
+      <a href="#" target="_blank" id="modal-github" class="btn-primary-glow btn-sm">
+        <i class="bi bi-github me-1"></i> View Repository
+      </a>
+      <button class="btn-outline-glow btn-sm" id="modal-dismiss">
+        Close ✦
+      </button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js?v=2.1"></script>
+</body>
+</html>
